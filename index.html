@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>about:blank</title>
   <style>
-    body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
-    .card { background: #1e293b; padding: 2rem 2.5rem; border-radius: 20px; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.4); max-width: 480px; width: 90%; }
-    .code { font-size: 1.75rem; font-weight: 700; color: #38bdf8; margin: 1.25rem 0; letter-spacing: 0.5px; }
+    body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 1rem; box-sizing: border-box; }
+    .card { background: #1e293b; padding: 3rem 3.5rem; border-radius: 20px; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.4); max-width: 680px; width: 92%; }
+    .code { font-size: 1.25rem; font-weight: 700; color: #38bdf8; margin: 1.25rem 0; letter-spacing: 0.5px; }
     .time { font-size: 0.85rem; color: #94a3b8; margin-bottom: 1.5rem; }
     .btn { display: inline-block; background: #22c55e; color: #052e16; font-weight: 700; padding: 0.75rem 1.5rem; border-radius: 20px; text-decoration: none; }
     .btn:hover { background: #4ade80; }
+    .extra-section { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #334155; }
+    .extra-text { font-size: 0.9rem; color: #cbd5e1; margin-bottom: 1rem; line-height: 1.4; }
+    .btn-secondary { display: inline-block; background: #38bdf8; color: #082f49; font-weight: 700; padding: 0.75rem 1.5rem; border-radius: 20px; text-decoration: none; }
+    .btn-secondary:hover { background: #7dd3fc; }
   </style>
 </head>
 <body>
@@ -20,6 +24,11 @@
     <div class="code" id="code">Loading...</div>
     <div class="time" id="updated"></div>
     <a class="btn" id="link" href="#" target="_blank" rel="noopener">Open Direct Link to Join Server</a>
+
+    <div class="extra-section">
+      <div class="extra-text">Check out my other websites - this one allows you to import custom skins into Minecraft : Education Edition!</div>
+      <a class="btn-secondary" href="https://zhenh0401.github.io/mcEDUskins" target="_blank" rel="noopener">Open MC:EDU Skin Packager</a>
+    </div>
   </div>
   <script>
     async function loadCode() {
