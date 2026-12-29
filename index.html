@@ -5,28 +5,116 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>about:blank</title>
   <style>
-    body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 1rem; box-sizing: border-box; }
-    .card { background: #1e293b; padding: 3rem 3.5rem; border-radius: 20px; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.4); max-width: 680px; width: 92%; }
-    .code { font-size: 1.25rem; font-weight: 700; color: #38bdf8; margin: 1.25rem 0; letter-spacing: 0.5px; }
-    .time { font-size: 0.85rem; color: #94a3b8; margin-bottom: 1.5rem; }
-    .btn { display: inline-block; background: #22c55e; color: #052e16; font-weight: 700; padding: 0.75rem 1.5rem; border-radius: 20px; text-decoration: none; }
-    .btn:hover { background: #4ade80; }
-    .extra-section { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #334155; }
-    .extra-text { font-size: 0.9rem; color: #cbd5e1; margin-bottom: 1rem; line-height: 1.4; }
-    .btn-secondary { display: inline-block; background: #38bdf8; color: #082f49; font-weight: 700; padding: 0.75rem 1.5rem; border-radius: 20px; text-decoration: none; }
-    .btn-secondary:hover { background: #7dd3fc; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, #090d16 70%);
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 1.25rem;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      padding: 2.75rem 3rem;
+      border-radius: 24px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      max-width: 660px;
+      width: 100%;
+    }
+    .server-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.28);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.1rem;
+    }
+    .label {
+      font-size: 0.95rem;
+      color: #94a3b8;
+      letter-spacing: 0.02em;
+    }
+    .code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: clamp(1.85rem, 4.5vw, 2.65rem);
+      font-weight: 800;
+      color: #38bdf8;
+      background: rgba(2, 6, 23, 0.65);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      border-radius: 16px;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0 0.85rem;
+      letter-spacing: 0.08em;
+      word-break: break-word;
+    }
+    .time {
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-bottom: 1.75rem;
+    }
+    .btn, .btn-secondary {
+      display: inline-block;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.8rem 1.6rem;
+      border-radius: 14px;
+      text-decoration: none;
+      transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn {
+      background: #22c55e;
+      color: #052e16;
+      box-shadow: 0 8px 20px rgba(34, 197, 94, 0.22);
+    }
+    .btn:hover {
+      background: #4ade80;
+      transform: translateY(-1px);
+    }
+    .extra-section {
+      margin-top: 2.25rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    .extra-text {
+      font-size: 0.92rem;
+      color: #cbd5e1;
+      margin-bottom: 1.1rem;
+      line-height: 1.5;
+    }
+    .btn-secondary {
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .btn-secondary:hover {
+      background: rgba(56, 189, 248, 0.24);
+      color: #bae6fd;
+      transform: translateY(-1px);
+    }
   </style>
 </head>
 <body>
   <div class="card">
-    <div>Minecraft Server : Geyser, zhenh</div>
-    <div>Minecraft Education Join Code</div>
+    <div class="server-badge">Minecraft Server : Geyser, zhenh</div>
+    <div class="label">Minecraft Education Join Code</div>
     <div class="code" id="code">Loading...</div>
     <div class="time" id="updated"></div>
     <a class="btn" id="link" href="#" target="_blank" rel="noopener">Open Direct Link to Join Server</a>
 
     <div class="extra-section">
-      <div class="extra-text">Check out my other websites - this one allows you to import custom skins into Minecraft : Education Edition!</div>
+      <div class="extra-text">Check out my other website - this one allows you to import custom skins into Minecraft : Education Edition!</div>
       <a class="btn-secondary" href="https://zhenh0401.github.io/mcEDUskins" target="_blank" rel="noopener">Open MC:EDU Skin Packager</a>
     </div>
   </div>
