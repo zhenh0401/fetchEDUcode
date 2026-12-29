@@ -6,19 +6,20 @@
   <title>about:blank</title>
   <style>
     body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
-    .card { background: #1e293b; padding: 2rem 2.5rem; border-radius: 16px; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.4); max-width: 420px; width: 90%; }
+    .card { background: #1e293b; padding: 2rem 2.5rem; border-radius: 20px; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.4); max-width: 480px; width: 90%; }
     .code { font-size: 1.75rem; font-weight: 700; color: #38bdf8; margin: 1.25rem 0; letter-spacing: 0.5px; }
     .time { font-size: 0.85rem; color: #94a3b8; margin-bottom: 1.5rem; }
-    .btn { display: inline-block; background: #22c55e; color: #052e16; font-weight: 700; padding: 0.75rem 1.5rem; border-radius: 10px; text-decoration: none; }
+    .btn { display: inline-block; background: #22c55e; color: #052e16; font-weight: 700; padding: 0.75rem 1.5rem; border-radius: 20px; text-decoration: none; }
     .btn:hover { background: #4ade80; }
   </style>
 </head>
 <body>
   <div class="card">
+    <div>Minecraft Server : Geyser, zhenh</div>
     <div>Minecraft Education Join Code</div>
     <div class="code" id="code">Loading...</div>
     <div class="time" id="updated"></div>
-    <a class="btn" id="link" href="#" target="_blank" rel="noopener">Open Direct Link</a>
+    <a class="btn" id="link" href="#" target="_blank" rel="noopener">Open Direct Link to Join Server</a>
   </div>
   <script>
     async function loadCode() {
