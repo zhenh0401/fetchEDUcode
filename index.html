@@ -1,137 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>about:blank</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>Minecraft Education Join Code</title>
   <style>
-    * { box-sizing: border-box; }
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top, #172554 0%, #090d16 70%);
-      color: #f8fafc;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
+    * {
+      box-sizing: border-box;
       margin: 0;
-      padding: 1rem;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #13203b 0%, #070b14 100%);
+      color: #e2e8f0;
+      padding: 20px;
     }
     .card {
-      background: rgba(15, 23, 42, 0.88);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(148, 163, 184, 0.16);
-      padding: 2.25rem 2.5rem;
-      border-radius: 22px;
-      text-align: center;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-      max-width: 540px;
       width: 100%;
+      max-width: 540px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.15);
+      border-radius: 16px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
     }
-    .server-badge {
+    .badge {
       display: inline-block;
-      font-size: 0.75rem;
+      padding: 6px 14px;
+      font-size: 12px;
       font-weight: 600;
-      text-transform: uppercase;
       letter-spacing: 0.08em;
       color: #93c5fd;
-      background: rgba(59, 130, 246, 0.14);
-      border: 1px solid rgba(59, 130, 246, 0.28);
-      padding: 0.3rem 0.8rem;
+      background: rgba(30, 58, 138, 0.35);
+      border: 1px solid rgba(96, 165, 250, 0.25);
       border-radius: 999px;
-      margin-bottom: 1rem;
+      margin-bottom: 20px;
     }
-    .label {
-      font-size: 0.9rem;
+    .subtitle {
+      font-size: 15px;
       color: #94a3b8;
-      letter-spacing: 0.02em;
+      margin-bottom: 16px;
     }
-    .code {
+    .code-box {
+      background: #060d1f;
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 12px;
+      padding: 22px 16px;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: clamp(1.45rem, 3.2vw, 1.85rem);
+      font-size: 24px;
       font-weight: 700;
-      color: #38bdf8;
-      background: rgba(2, 6, 23, 0.65);
-      border: 1px solid rgba(56, 189, 248, 0.22);
-      border-radius: 14px;
-      padding: 0.8rem 1.1rem;
-      margin: 0.9rem 0 0.75rem;
-      letter-spacing: 0.06em;
-      word-break: break-word;
+      color: #bae6fd;
+      letter-spacing: 0.04em;
+      line-height: 1.45;
+      margin-bottom: 14px;
     }
-    .time {
-      font-size: 0.82rem;
+    .updated {
+      font-size: 13px;
       color: #64748b;
-      margin-bottom: 1.5rem;
-    }
-    .btn, .btn-secondary {
-      display: inline-block;
-      font-weight: 700;
-      font-size: 0.9rem;
-      padding: 0.72rem 1.4rem;
-      border-radius: 14px;
-      text-decoration: none;
-      transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+      margin-bottom: 22px;
     }
     .btn {
-      background: #22c55e;
-      color: #052e16;
-      box-shadow: 0 8px 20px rgba(34, 197, 94, 0.2);
+      display: inline-block;
+      padding: 13px 26px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.12s ease, opacity 0.12s ease;
     }
     .btn:hover {
-      background: #4ade80;
       transform: translateY(-1px);
+      opacity: 0.92;
     }
-    .extra-section {
-      margin-top: 1.85rem;
-      padding-top: 1.4rem;
-      border-top: 1px solid rgba(148, 163, 184, 0.14);
+    .btn-green {
+      background: #22c55e;
+      color: #052e16;
     }
-    .extra-text {
-      font-size: 0.88rem;
+    .divider {
+      border: none;
+      border-top: 1px solid rgba(148, 163, 184, 0.12);
+      margin: 28px 0 22px;
+    }
+    .promo {
+      font-size: 14px;
       color: #cbd5e1;
-      margin-bottom: 1rem;
-      line-height: 1.45;
+      line-height: 1.5;
+      margin-bottom: 16px;
     }
-    .btn-secondary {
-      background: rgba(56, 189, 248, 0.14);
+    .btn-blue {
+      background: #0f294a;
       color: #7dd3fc;
-      border: 1px solid rgba(56, 189, 248, 0.35);
-    }
-    .btn-secondary:hover {
-      background: rgba(56, 189, 248, 0.24);
-      color: #bae6fd;
-      transform: translateY(-1px);
+      border: 1px solid rgba(56, 189, 248, 0.25);
     }
   </style>
 </head>
 <body>
   <div class="card">
-    <div class="server-badge">Minecraft Server : Geyser, zhenh</div>
-    <div class="label">Minecraft Education Join Code</div>
-    <div class="code" id="code">Loading...</div>
-    <div class="time" id="updated"></div>
-    <a class="btn" id="link" href="#" target="_blank" rel="noopener">Open Direct Link to Join Server</a>
+    <div class="badge">MINECRAFT SERVER : GEYSER, ZHENH</div>
+    <div class="subtitle">Minecraft Education Join Code</div>
+    <div class="code-box" id="code">Loading...</div>
+    <div class="updated" id="updated">Updated: --</div>
+    <a class="btn btn-green" id="join-link" href="#" target="_blank" rel="noopener">Open Direct Link to Join Server</a>
 
-    <div class="extra-section">
-      <div class="extra-text">Check out my other websites - this one allows you to import custom skins into Minecraft : Education Edition!</div>
-      <a class="btn-secondary" href="https://zhenh0401.github.io/mcEDUskins" target="_blank" rel="noopener">Open MC:EDU Skin Packager</a>
-    </div>
+    <hr class="divider" />
+
+    <p class="promo">
+      Check out my other websites - this one allows you to import custom skins into Minecraft : Education Edition!
+    </p>
+    <a class="btn btn-blue" href="https://github.io" target="_blank" rel="noopener">Open MC:EDU Skin Packager</a>
   </div>
+
   <script>
     async function loadCode() {
       try {
-        const res = await fetch('./code.json?t=' + Date.now());
+        const res = await fetch(`code.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
         const data = await res.json();
-        document.getElementById('code').textContent = data.code || 'No active session';
-        document.getElementById('updated').textContent = 'Updated: ' + (data.updated || 'Unknown');
-        const btn = document.getElementById('link');
-        if (data.link) { btn.href = data.link; btn.style.display = 'inline-block'; }
-        else { btn.style.display = 'none'; }
-      } catch (e) {
-        document.getElementById('code').textContent = 'Offline / Not yet synced';
+
+        const codeEl = document.getElementById("code");
+        const updatedEl = document.getElementById("updated");
+        const linkEl = document.getElementById("join-link");
+
+        if (codeEl && data.code) codeEl.textContent = data.code;
+        if (updatedEl && data.updated) updatedEl.textContent = `Updated: ${data.updated}`;
+        if (linkEl && data.link) linkEl.href = data.link;
+      } catch (err) {
+        console.error("Error loading code.json:", err);
       }
     }
+
     loadCode();
     setInterval(loadCode, 15000);
   </script>
