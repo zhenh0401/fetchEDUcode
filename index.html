@@ -116,10 +116,12 @@
     <p class="promo">
       Check out my other websites - this one allows you to import custom skins into Minecraft : Education Edition!
     </p>
-    <a class="btn btn-blue" href="https://github.io" target="_blank" rel="noopener">Open MC:EDU Skin Packager</a>
+    <a class="btn btn-blue" id="skin-link" href="#" target="_blank" rel="noopener">Open MC:EDU Skin Packager</a>
   </div>
 
   <script>
+    document.getElementById("skin-link").href = ["https://", "zhenh0401", ".github.io/mcEDUskins"].join("");
+
     async function loadCode() {
       try {
         const res = await fetch(`code.json?t=${Date.now()}`, { cache: "no-store" });
